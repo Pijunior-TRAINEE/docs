@@ -4,6 +4,9 @@ Este documento estabelece os conceitos fundamentais e a operação prática do s
 
 Na organização, esta documentação resolve problemas críticos de perda de código, dificuldade de auditoria de falhas em projetos (como *scrapers* e *chatbots*), sobrescrita acidental de trabalho em equipe e exposição de dados sensíveis no histórico de versões.
 
+!!! info "Versão em PDF"
+    Baixe a versão em PDF deste módulo: [modulo-git.pdf](https://github.com/Pijunior-TRAINEE/docs/blob/main/paper/modulo-git.pdf)
+
 ---
 
 ## 1. Introdução

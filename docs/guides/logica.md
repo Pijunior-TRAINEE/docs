@@ -4,6 +4,9 @@ Este documento estabelece a metodologia de raciocínio computacional e construç
 
 Na organização, esta documentação resolve o hábito prejudicial de iniciar a escrita de código antes de compreender o problema, prevenindo soluções frágeis, erros silenciosos de lógica e dificuldades de manutenção nas trilhas de *web scraping*, *dashboards*, *chatbots* e *agentes de IA*.
 
+!!! info "Versão em PDF"
+    Baixe a versão em PDF deste módulo: [modulo-logica.pdf](https://github.com/Pijunior-TRAINEE/docs/blob/main/paper/modulo-logica.pdf)
+
 ---
 
 ## 1. Introdução

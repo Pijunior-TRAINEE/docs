@@ -4,6 +4,9 @@ Este documento apresenta os fundamentos da linguagem **Python** utilizados nos p
 
 Na organização, o domínio desta base permite que os membros compreendam códigos existentes e desenvolvam soluções próprias de forma padronizada nas trilhas de *web scraping*, *dashboards*, *chatbots* e *agentes de IA*, evitando conflitos de dependências entre projetos e erros recorrentes de manipulação de dados.
 
+!!! info "Versão em PDF"
+    Baixe a versão em PDF deste módulo: [modulo-python.pdf](https://github.com/Pijunior-TRAINEE/docs/blob/main/paper/modulo-python.pdf)
+
 ---
 
 ## 1. Introdução

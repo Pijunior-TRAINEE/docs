@@ -4,6 +4,9 @@ Este documento estabelece o fluxo de trabalho colaborativo utilizando o **GitHub
 
 Na organização, este processo resolve problemas de isolamento do trabalho local, ausência de *backup* centralizado, falta de visibilidade sobre o andamento das tarefas e integração de código não revisado na versão oficial de produção.
 
+!!! info "Versão em PDF"
+    Baixe a versão em PDF deste módulo: [modulo-github.pdf](https://github.com/Pijunior-TRAINEE/docs/blob/main/paper/modulo-github.pdf)
+
 ---
 
 ## 1. Introdução
