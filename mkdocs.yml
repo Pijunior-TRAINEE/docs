@@ -1,0 +1,93 @@
+site_name: PiJunior - Trainee
+site_description: Documentação do projeto PiJunior Trainee
+site_author: PiJunior
+
+# URL canônica de produção (ajuste quando houver deploy)
+site_url: ""
+
+repo_name: pijunior/trainee
+repo_url: ""
+
+theme:
+  name: material
+  language: pt-BR
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: Mudar para o modo escuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/weather-sunny
+        name: Mudar para o modo claro
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.instant
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/solid/book
+      link: https://pijunior-ufmg.github.io/pi-lib/
+      name: Pi-Lib (Base de Conhecimento)
+    - icon: fontawesome/solid/globe
+      link: https://www.pijunior.com.br/
+      name: Site Oficial Pi Júnior
+    - icon: fontawesome/brands/instagram
+      link: https://www.instagram.com/pijunior_/
+      name: Instagram @pijunior_
+    - icon: fontawesome/solid/envelope
+      link: mailto:projetos@pijunior.com.br
+      name: E-mail de contato
+
+extra_css:
+  - assets/stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+plugins:
+  - search
+  - awesome-pages
+
+docs_dir: docs
+
+nav:
+  - Início: index.md
+  - Guias:
+      - guides/index.md
+      - Fundamentos de Git: guides/git.md
+      - GitHub e Colaboração: guides/github.md
+      - Lógica de Programação: guides/logica.md
+      - Fundamentos de Python: guides/python.md

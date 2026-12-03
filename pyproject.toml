@@ -1,0 +1,13 @@
+[project]
+name = "pijunior-trainee-docs"
+version = "0.1.0"
+description = "Documentação do projeto PiJunior Trainee"
+requires-python = ">=3.9"
+dependencies = [
+    "mkdocs>=1.6",
+    "mkdocs-material>=9.5",
+    "mkdocs-awesome-pages-plugin>=2.9",
+]
+
+[tool.uv]
+package = false
